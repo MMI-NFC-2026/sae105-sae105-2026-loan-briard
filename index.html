@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-en-title="Haute Tension — Home">Haute Tension — Accueil</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu" data-en="Skip to content">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur barre">
+      <a class="marque" href="index.html"><span aria-hidden="true">⚡︎</span> Haute Tension</a>
+      <div class="actions-entete">
+        <div class="choix-langue choix-langue-entete" role="group" aria-label="Langue / Language"><button type="button" lang="fr" data-langue="fr" aria-pressed="true">FR</button><button type="button" lang="en" data-langue="en" aria-pressed="false">EN</button></div>
+        <details class="menu">
+          <summary><span class="ouvrir" aria-hidden="true">☰</span><span class="sr ouvrir-texte" data-en="Open menu">Ouvrir le menu</span><span class="fermer" aria-hidden="true">×</span><span class="sr fermer-texte" data-en="Close menu">Fermer le menu</span></summary>
+          <div class="menu-panneau">
+            <a class="marque" href="index.html"><span aria-hidden="true">⚡︎</span> Haute Tension</a>
+            <nav aria-label="Navigation principale" data-en-aria="Main navigation">
+              <a href="index.html" aria-current="page" data-en="Home">Accueil</a>
+              <a href="concerts.html" data-en="What's on">La programmation</a>
+              <a href="la-salle.html" data-en="Venue">La salle</a>
+              <a href="contact.html" data-en="Contact">Contact</a>
+            </nav>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="section">
+      <div class="conteneur deux-colonnes">
+        <div class="pile">
+          <p class="badge" data-en="Contemporary music venue">Salle de musiques actuelles</p>
+          <h1 data-en="Loud music, sweat, and the stage just two metres away.">Du son, de la sueur, et la scène à deux mètres.</h1>
+          <p class="chapo lettrine" data-en="Set in a former power station, our 400-capacity venue hosts 60 concerts each season, from local bands to European tours.">Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
+          <a class="bouton" href="concerts.html" data-en="See what's on →">Voir la programmation →</a>
+        </div>
+        <img class="photo" src="medias/accroche.jpg" alt="Une foule devant une scène éclairée, mains levées" data-en-alt="A crowd with raised hands in front of a brightly lit stage">
+      </div>
+    </section>
+
+    <section class="section retrait">
+      <div class="conteneur pile" data-carrousel-groupe>
+        <h2 data-en="Upcoming concerts">Les prochains concerts</h2>
+        <p data-en="Tickets are available from the box office and at the door on concert nights, subject to availability.">Billets en vente à la billetterie, et sur place les soirs de concert dans la limite des places disponibles.</p>
+        <div class="carrousel-wrapper">
+          <div class="carrousel" id="carrousel-concerts" data-carrousel role="region" aria-label="Prochains concerts" data-en-aria="Upcoming concerts" tabindex="0">
+            <article class="carte">
+              <img src="medias/item-1-les-abeilles-electriques.jpg" alt="Une guitariste sur scène, lumières chaudes" data-en-alt="A guitarist on stage under warm lights" loading="lazy">
+              <div class="carte-texte"><span class="badge">Rock</span><h3><a href="les-abeilles-electriques.html">Les Abeilles Électriques</a></h3><p data-en-html="Fri, Jan 15 · 8:30 pm<br>Main hall · €18">Ven. 15 janv. · 20 h 30<br>Grande salle · 18 €</p></div>
+            </article>
+            <article class="carte">
+              <img src="medias/item-2-nila.jpg" alt="Des machines et des synthétiseurs éclairés" data-en-alt="Lit electronic music equipment and synthesizers" loading="lazy">
+              <div class="carte-texte"><span class="badge" data-en="Electronic">Électro</span><h3><a href="nila.html">Nila</a></h3><p data-en-html="Sat, Jan 16 · 10 pm<br>Main hall · €15">Sam. 16 janv. · 22 h<br>Grande salle · 15 €</p></div>
+            </article>
+            <article class="carte">
+              <img src="medias/item-3-kassim-et-la-fanfare-du-nord.jpg" alt="Des cuivres sur scène" data-en-alt="Brass players on stage" loading="lazy">
+              <div class="carte-texte"><span class="badge">Jazz</span><h3>Kassim et la Fanfare du Nord</h3><p data-en-html="Thu, Jan 21 · 8 pm<br>Club · €12">Jeu. 21 janv. · 20 h<br>Club · 12 €</p></div>
+            </article>
+          </div>
+          <div class="carrousel-commandes">
+            <button class="fleche-carrousel" type="button" data-carrousel-precedent aria-label="Concert précédent" data-en-aria="Previous concert" aria-controls="carrousel-concerts">←</button>
+            <button class="fleche-carrousel" type="button" data-carrousel-suivant aria-label="Concert suivant" data-en-aria="Next concert" aria-controls="carrousel-concerts">→</button>
+          </div>
+        </div>
+        <a class="bouton" href="concerts.html" data-en="Full lineup →">Toute la programmation →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur pile">
+        <h2 data-en="A night at a show">Un soir de concert</h2>
+        <ol class="pile">
+          <li><h3 data-en="Get your ticket">Vous prenez votre billet</h3><p data-en="At the box office, or at the door on the night if tickets are still available.">À la billetterie, ou sur place le soir même s’il reste des places.</p></li>
+          <li><h3 data-en="Arrive when doors open">Vous arrivez à l’ouverture</h3><p data-en="Doors open one hour before the show. The bar and cloakroom open then too.">Les portes ouvrent une heure avant. Le bar et le vestiaire aussi.</p></li>
+          <li><h3 data-en="Protect your hearing">Vous protégez vos oreilles</h3><p data-en="Free earplugs are available at the entrance. Your ears will thank you.">Des bouchons vous attendent à l’entrée, gratuitement. Vos oreilles vous remercieront.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section sombre">
+      <div class="conteneur"><figure class="citation pile"><blockquote data-en="“I played here for the first time at the emerging artists showcase, aged seventeen. Five years later, I’m back as the headliner.”">« J’ai joué ici pour la première fois au tremplin, à dix-sept ans. Cinq ans plus tard, je reviens en tête d’affiche. »</blockquote><figcaption data-en="Nila, electronic artist">Nila, artiste électro</figcaption></figure></div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur pile">
+        <h2 data-en="Become a volunteer">Devenir bénévole</h2>
+        <p data-en="Front of house, bar, dressing rooms, posters: 80 volunteers keep the venue running. In return, you can attend concerts and get a behind-the-scenes look.">Accueil, bar, loges, affichage : 80 bénévoles font vivre la salle. En échange, vous assistez aux concerts, et vous découvrez l’envers du décor.</p>
+        <a class="bouton" href="contact.html" data-en="Join the volunteers →">Rejoindre les bénévoles →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied section sombre">
+    <div class="conteneur"><strong>Haute Tension</strong><p data-en="Contemporary music venue">Salle de musiques actuelles</p>
+      <address>3 rue de la Centrale, 25700 Valentigney</address>
+      <p data-en="Box office: Tuesday to Friday, 2–6 pm · concert nights from doors opening">Billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+      <p><span data-en="Email:">Courriel :</span> <a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a> · <span data-en="Phone:">Téléphone :</span> <a href="tel:+33353010055">03 53 01 00 55</a></p>
+      <nav aria-label="Pied de page" data-en-aria="Footer navigation"><a href="concerts.html" data-en="What's on">La programmation</a><a href="la-salle.html" data-en="Venue">La salle</a><a href="contact.html" data-en="Contact">Contact</a><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a></nav>
+      <small data-en="© 2027 Haute Tension — non-profit association">© 2027 Haute Tension — association loi 1901</small>
+    </div>
+  </footer>
+  <script src="interactions.js"></script>
+</body>
+</html>

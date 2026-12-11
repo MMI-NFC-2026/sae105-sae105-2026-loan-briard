@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-en-title="What's on — Haute Tension">La programmation — Haute Tension</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu" data-en="Skip to content">Aller au contenu</a>
+  <header class="entete"><div class="conteneur barre">
+    <a class="marque" href="index.html"><span aria-hidden="true">⚡︎</span> Haute Tension</a>
+    <div class="actions-entete">
+      <div class="choix-langue choix-langue-entete" role="group" aria-label="Langue / Language"><button type="button" lang="fr" data-langue="fr" aria-pressed="true">FR</button><button type="button" lang="en" data-langue="en" aria-pressed="false">EN</button></div>
+      <details class="menu"><summary><span class="ouvrir" aria-hidden="true">☰</span><span class="sr ouvrir-texte" data-en="Open menu">Ouvrir le menu</span><span class="fermer" aria-hidden="true">×</span><span class="sr fermer-texte" data-en="Close menu">Fermer le menu</span></summary>
+        <div class="menu-panneau"><a class="marque" href="index.html"><span aria-hidden="true">⚡︎</span> Haute Tension</a><nav aria-label="Navigation principale" data-en-aria="Main navigation"><a href="index.html" data-en="Home">Accueil</a><a href="concerts.html" aria-current="page" data-en="What's on">La programmation</a><a href="la-salle.html" data-en="Venue">La salle</a><a href="contact.html" data-en="Contact">Contact</a></nav></div>
+      </details>
+    </div>
+  </div></header>
+  <main class="section" id="contenu"><div class="conteneur pile">
+    <nav class="fil" aria-label="Fil d’Ariane" data-en-aria="Breadcrumb"><a href="index.html" data-en="Home">Accueil</a> / <span data-en="What's on">La programmation</span></nav>
+    <h1 class="titre-compact" data-en="What's on">La programmation</h1>
+    <p class="chapo lisible" data-en="Main hall: 400 standing capacity. Club: 120 capacity, with some seating. Reduced rates for under-25s, jobseekers and members.">Grande salle : 400 places debout. Club : 120 places, en partie assises. Tarif réduit pour les moins de 25 ans, les demandeurs d’emploi et les adhérents.</p>
+    <form data-filtres-concerts>
+      <fieldset class="filtres">
+        <legend data-en="Filter the lineup">Filtrer la programmation</legend>
+        <div><label for="style" data-en="Genre">Style</label><select id="style" name="style"><option value="tous" data-en="All">Tous</option><option value="Rock">Rock</option><option value="Électro" data-en="Electronic">Électro</option><option value="Rap">Rap</option><option value="Chanson" data-en="French songs">Chanson</option><option value="Jazz">Jazz</option></select></div>
+        <div><label for="month" data-en="Month">Mois</label><select id="month" name="month"><option value="tous" data-en="All months">Tous les mois</option><option value="Janvier" data-en="January 2027">Janvier 2027</option><option value="Février" data-en="February 2027">Février 2027</option></select></div>
+        <button class="bouton" type="submit" data-en="Filter">Filtrer</button>
+      </fieldset>
+    </form>
+    <h2 data-en="Upcoming concerts">Les prochains concerts</h2><p aria-live="polite" data-compteur-concerts data-en="6 concerts in January and February">6 concerts en janvier et février</p>
+    <div class="cartes">
+      <article class="carte" data-concert data-style="Rock" data-mois="Janvier"><img src="medias/item-1-les-abeilles-electriques.jpg" alt="Une guitariste sur scène, lumières chaudes" data-en-alt="A guitarist on stage under warm lights" loading="lazy"><div class="carte-texte"><span class="badge">Rock</span><h3><a href="les-abeilles-electriques.html">Les Abeilles Électriques</a></h3><p data-en-html="Fri, Jan 15 · 8:30 pm<br>Main hall · €18">Ven. 15 janv. · 20 h 30<br>Grande salle · 18 €</p></div></article>
+      <article class="carte" data-concert data-style="Électro" data-mois="Janvier"><img src="medias/item-2-nila.jpg" alt="Des machines et des synthétiseurs éclairés" data-en-alt="Lit electronic music equipment and synthesizers" loading="lazy"><div class="carte-texte"><span class="badge" data-en="Electronic">Électro</span><h3><a href="nila.html">Nila</a></h3><p data-en-html="Sat, Jan 16 · 10 pm<br>Main hall · €15">Sam. 16 janv. · 22 h<br>Grande salle · 15 €</p></div></article>
+      <article class="carte" data-concert data-style="Jazz" data-mois="Janvier"><img src="medias/item-3-kassim-et-la-fanfare-du-nord.jpg" alt="Des cuivres sur scène" data-en-alt="Brass players on stage" loading="lazy"><div class="carte-texte"><span class="badge">Jazz</span><h3>Kassim et la Fanfare du Nord</h3><p data-en-html="Thu, Jan 21 · 8 pm<br>Club · €12">Jeu. 21 janv. · 20 h<br>Club · 12 €</p></div></article>
+      <article class="carte" data-concert data-style="Tous styles" data-mois="Janvier"><img src="medias/item-4-tremplin-jeunes-talents.jpg" alt="Un jeune groupe en répétition" data-en-alt="A young band rehearsing" loading="lazy"><div class="carte-texte"><span class="badge" data-en="All genres">Tous styles</span><h3 data-en="Young talents showcase">Tremplin jeunes talents</h3><p data-en-html="Sat, Jan 23 · 7 pm<br>Main hall · free">Sam. 23 janv. · 19 h<br>Grande salle · gratuit</p></div></article>
+      <article class="carte" data-concert data-style="Chanson" data-mois="Janvier"><img src="medias/item-5-mira-loup.jpg" alt="Une chanteuse au micro, lumière douce" data-en-alt="A singer at a microphone in soft light" loading="lazy"><div class="carte-texte"><span class="badge" data-en="French songs">Chanson</span><h3>Mira Loup</h3><p data-en-html="Fri, Jan 29 · 8:30 pm<br>Club · €14">Ven. 29 janv. · 20 h 30<br>Club · 14 €</p></div></article>
+      <article class="carte" data-concert data-style="Rap" data-mois="Février"><img src="medias/item-6-bruit-blanc.jpg" alt="Un rappeur et une foule en contre-jour" data-en-alt="A rapper and a crowd in silhouette" loading="lazy"><div class="carte-texte"><span class="badge">Rap</span><h3>Bruit Blanc</h3><p data-en-html="Sat, Feb 6 · 9 pm<br>Main hall · €20">Sam. 6 févr. · 21 h<br>Grande salle · 20 €</p></div></article>
+    </div>
+  </div></main>
+  <footer class="pied section sombre"><div class="conteneur"><strong>Haute Tension</strong><p data-en="Contemporary music venue">Salle de musiques actuelles</p><address>3 rue de la Centrale, 25700 Valentigney</address><p data-en="Box office: Tuesday to Friday, 2–6 pm · concert nights from doors opening">Billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p><p><span data-en="Email:">Courriel :</span> <a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a> · <span data-en="Phone:">Téléphone :</span> <a href="tel:+33353010055">03 53 01 00 55</a></p><nav aria-label="Pied de page" data-en-aria="Footer navigation"><a href="index.html" data-en="Home">Accueil</a><a href="la-salle.html" data-en="Venue">La salle</a><a href="contact.html" data-en="Contact">Contact</a><a href="mentions-legales.html" data-en="Legal notice">Mentions légales</a></nav><small data-en="© 2027 Haute Tension — non-profit association">© 2027 Haute Tension — association loi 1901</small></div></footer>
+  <script src="interactions.js"></script>
+</body>
+</html>
